@@ -1,0 +1,17 @@
+{
+  "name": "Rapport CURTIS de l'État du Terrorisme en Afrique",
+  "short_name": "Rapport CURTIS",
+  "description": "Rapport CURTIS sur l'état du terrorisme en Afrique, 2014-2026, prospectif à l'horizon 2035. Par Jean-François CURTIS, Stratégiste. STRATEGEO.",
+  "lang": "fr",
+  "dir": "ltr",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0d0b08",
+  "theme_color": "#0d0b08",
+  "icons": [
+    { "src": "icon.png", "sizes": "192x192 512x512 1024x1024", "type": "image/png", "purpose": "any" },
+    { "src": "icon.png", "sizes": "1024x1024", "type": "image/png", "purpose": "maskable" }
+  ]
+}
